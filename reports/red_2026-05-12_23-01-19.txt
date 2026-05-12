@@ -1,0 +1,23 @@
+========================================
+REPORTE DE RED — 2026-05-12_23-01-19
+========================================
+
+--- Interfaces ---
+
+--- Rutas ---
+
+--- DNS ---
+
+--- Ping ---
+[OK] google.com reachable
+[OK] 8.8.8.8 reachable
+[OK] github.com reachable
+
+--- HTTP ---
+[OK] google.com HTTP 301
+[OK] github.com HTTP 200
+
+--- Puertos abiertos ---
+
+Reporte guardado en:
+/root/devops-TP04/reports/red_2026-05-12_23-01-19.txt
